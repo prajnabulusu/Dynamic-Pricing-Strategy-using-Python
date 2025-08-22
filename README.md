@@ -50,22 +50,6 @@ The goal was to move from a **static pricing model** (only based on delivery tim
 - **Modeling**: RandomForestRegressor (Scikit-learn)  
 - **Tools**: Jupyter/Colab, GitHub  
 
----
-
-## 📂 Repository Structure  
-```
-📦 dynamic-pricing-strategy
- ┣ 📜 README.md
- ┣ 📜 requirements.txt
- ┣ 📂 notebooks
- ┃ ┗ 📜 dynamic_pricing.ipynb
- ┣ 📂 data
- ┃ ┗ 📜 my_quick_commerce_data.csv
- ┣ 📂 dashboard
- ┃ ┗ 📜 powerbi_dashboard.pbix
- ┗ 📂 images
-    ┗ 📜 sample_visuals.png
-```
 
 ---
 
@@ -87,9 +71,6 @@ The goal was to move from a **static pricing model** (only based on delivery tim
 
 ---
 
-## 📸 Sample Visuals (Screenshots)  
-_Add Power BI screenshots & sample plots here_  
-
 ---
 
 ## 🎯 Key Learnings  
@@ -102,10 +83,6 @@ _Add Power BI screenshots & sample plots here_
 
 ## 👩‍💻 Author  
 **Prajna Bulusu**  
-- 📧 Email: [your-email]  
-- 💼 LinkedIn: [your-linkedin]  
-- 📂 Portfolio: [your-portfolio-link]  
-
 ---
 
 ⭐ If you found this project useful, give it a star!
